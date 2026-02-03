@@ -1,0 +1,9 @@
+com\bookauthor\service\BookService.class
+com\bookauthor\entity\Book.class
+com\bookauthor\BookAuthorManagementApplication.class
+com\bookauthor\repository\BookRepository.class
+com\bookauthor\controller\AuthorController.class
+com\bookauthor\controller\BookController.class
+com\bookauthor\repository\AuthorRepository.class
+com\bookauthor\service\AuthorService.class
+com\bookauthor\entity\Author.class
